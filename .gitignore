@@ -1,0 +1,17 @@
+# Fichiers de données générés par le programme
+*.dat
+
+# Dossiers de compilation
+bin/
+obj/
+
+# Fichiers spécifiques à l'IDE (Code::Blocks)
+*.depend
+*.layout
+*.cbp
+
+# Rapport de cours (pas nécessaire sur le repo public)
+Rapport.docx
+
+# Dossier de sauvegarde dupliqué (backup du projet complet fait pendant le développement)
+projet partie finale/
